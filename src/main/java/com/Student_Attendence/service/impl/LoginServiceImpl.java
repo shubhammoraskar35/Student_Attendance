@@ -70,7 +70,6 @@ public class LoginServiceImpl implements LoginService {
         LoginDto loginDto = new LoginDto();
         loginDto.setId(login.getId());
         loginDto.setUsername(login.getUsername());
-
         return loginDto;
     }
 
